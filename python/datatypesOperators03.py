@@ -37,3 +37,5 @@ print("a<=b", a<=b)
 #input() function is used to take input from user
 a=int(input("enter your name:"))
 print(type(a))
+
+
